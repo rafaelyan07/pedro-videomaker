@@ -1,0 +1,14 @@
+# dependências (não fazem parte do site)
+node_modules/
+package.json
+package-lock.json
+
+# sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# editores
+.vscode/
+.idea/
+*.swp

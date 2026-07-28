@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pedro Videomaker — Cinegrafia Cirúrgica &amp; Registro de Procedimentos</title>
+<meta name="description" content="Pedro Videomaker filma cirurgias, procedimentos e bastidores de centro cirúrgico em São Paulo – SP e região. Atravesse a lente e conheça o olhar.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pedro Videomaker — Cinegrafia Cirúrgica">
+<meta property="og:description" content="Um site-experiência: atravesse a lente e conheça o olhar de quem filma dentro do centro cirúrgico.">
+<meta property="og:image" content="assets/img/hero-camera.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+<!-- ══════════ loader ══════════ -->
+<div id="loader" role="status" aria-live="polite">
+  <div class="loader-core">
+    <svg class="loader-iris" viewBox="0 0 120 120" aria-hidden="true">
+      <g class="li-blades">
+        <path d="M60 18 L84 32 L84 60 Z"/><path d="M84 32 L102 60 L84 88 Z"/>
+        <path d="M84 88 L60 102 L36 88 Z"/><path d="M36 88 L18 60 L36 32 Z"/>
+        <path d="M36 32 L60 18 L60 46 Z"/>
+      </g>
+      <circle class="li-track" cx="60" cy="60" r="52" stroke-width="1.5"/>
+      <circle class="li-ring" cx="60" cy="60" r="52" stroke-width="1.5"/>
+    </svg>
+    <p class="loader-name">Pedro Videomaker</p>
+    <p class="loader-status"><span id="loadPct">0</span>% · carregando a experiência</p>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor-label">rec</span></div>
+
+<!-- ══════════ nav ══════════ -->
+<header class="nav">
+  <a class="nav-brand" href="#topo" data-scroll>Pedro <em>Videomaker</em></a>
+  <nav class="nav-links" aria-label="Navegação principal">
+    <a href="#portfolio" data-scroll>Portfólio</a>
+    <a href="#registros" data-scroll>Registros</a>
+    <a href="#sobre" data-scroll>Sobre</a>
+    <a href="#experiencia" data-scroll>Experiência</a>
+    <a href="#depoimentos" data-scroll>Depoimentos</a>
+  </nav>
+  <div class="nav-actions">
+    <a class="btn btn-ghost nav-cta" href="#contato" data-scroll>Orçamento</a>
+    <button class="menu-btn" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu-overlay" aria-hidden="true">
+  <nav class="menu-list" aria-label="Menu">
+    <a href="#portfolio" data-scroll>Portfólio</a>
+    <a href="#registros" data-scroll>Registros cirúrgicos</a>
+    <a href="#sobre" data-scroll>Sobre o Pedro</a>
+    <a href="#experiencia" data-scroll>Experiência</a>
+    <a href="#depoimentos" data-scroll>Depoimentos</a>
+    <a href="#contato" data-scroll>Contato</a>
+  </nav>
+  <p class="menu-foot">São Paulo – SP · e região</p>
+</div>
+
+<!-- ══════════ hero ══════════ -->
+<main id="topo">
+<section class="hero" id="hero">
+  <div class="hero-stick">
+    <canvas id="film" aria-label="Travelling cinematográfico atravessando uma câmera em direção à mesa cirúrgica"></canvas>
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <div class="hero-overlay ho-intro">
+      <p class="eyebrow">São Paulo – SP · e região</p>
+      <p class="eyebrow" style="margin-bottom:26px">Cinegrafia cirúrgica &amp; registro de procedimentos</p>
+      <h1 class="hero-title">Pedro <em>Videomaker</em></h1>
+      <p class="hero-sub">Cada procedimento acontece uma única vez.</p>
+    </div>
+
+    <div class="hero-overlay ho-1">
+      <p class="ho-line">Todo gesto preciso<br>merece ser visto <em>de perto</em>.</p>
+    </div>
+    <div class="hero-overlay ho-2">
+      <p class="ho-line">A técnica é sua.</p>
+      <p class="ho-small">o enquadramento é meu</p>
+    </div>
+    <div class="hero-overlay ho-3">
+      <p class="ho-line"><em>Atravesse</em> a lente.</p>
+    </div>
+
+    <div class="hero-hud" aria-hidden="true">
+      <div class="hud-left">
+        <span class="hud-label">abertura</span>
+        <span id="hudAperture">T/16</span>
+        <span class="hud-tc" id="hudTc">00:00:00:00</span>
+      </div>
+      <div class="hud-scroll">
+        <span>role para entrar</span>
+        <i class="hud-line"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ manifesto ══════════ -->
+<section class="manifesto">
+  <div class="wrap">
+    <p class="manifesto-line" data-reveal>A câmera grava.</p>
+    <p class="manifesto-line manifesto-amber" data-reveal><em>A direção revela.</em></p>
+    <p class="manifesto-body" data-reveal>
+      Você acabou de atravessar uma câmera — toda a engenharia dela existe para servir a um
+      único gesto. Do outro lado da lente é que mora o que importa: uma equipe treinada,
+      uma decisão tomada em segundos e um procedimento que não se repete.
+      É isso que eu filmo.
+    </p>
+  </div>
+</section>
+
+<!-- ══════════ portfólio ══════════ -->
+<section class="portfolio" id="portfolio">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label">Portfólio · ensaio conceitual<sup>*</sup></p>
+      <h2 class="sec-title">O que a lente viu</h2>
+      <p class="sec-sub">Planos de um dia de centro cirúrgico — do silêncio do preparo ao fechamento.</p>
+    </header>
+
+    <div class="pf-grid">
+      <figure class="tile tile-a" data-reveal data-iris data-cursor="view">
+        <div class="tile-media"><img data-media="preparo" src="assets/img/preparo.jpg" alt="Equipe cirúrgica em paramentação sob luz fria antes do procedimento" loading="lazy"></div>
+        <figcaption><span class="tile-cat">Preparo</span><span class="tile-name">O silêncio antes da incisão</span></figcaption>
+      </figure>
+
+      <figure class="tile tile-b" data-reveal data-wipe data-cursor="view">
+        <div class="tile-media"><img data-media="sala" src="assets/img/sala.jpg" alt="Plano geral da sala cirúrgica iluminada pelos focos cirúrgicos" loading="lazy"></div>
+        <figcaption><span class="tile-cat">Sala</span><span class="tile-name">Assepsia e enquadramento</span></figcaption>
+      </figure>
+
+      <figure class="tile tile-c" data-reveal data-wipe data-cursor="view">
+        <div class="tile-media"><img data-media="instrumental" src="assets/img/instrumental.jpg" alt="Close do instrumental cirúrgico estéril disposto na mesa auxiliar" loading="lazy"></div>
+        <figcaption><span class="tile-cat">Detalhe</span><span class="tile-name">O macro do instrumento</span></figcaption>
+      </figure>
+
+      <figure class="tile tile-d" data-reveal data-iris data-cursor="view">
+        <div class="tile-media"><img data-media="procedimento" src="assets/img/procedimento.jpg" alt="Mãos enluvadas do cirurgião em foco sob o campo iluminado" loading="lazy"></div>
+        <figcaption><span class="tile-cat">Procedimento</span><span class="tile-name">O gesto que decide</span></figcaption>
+      </figure>
+
+      <figure class="tile tile-e" data-reveal data-wipe data-cursor="view">
+        <div class="tile-media"><img data-media="equipe" src="assets/img/equipe.jpg" alt="Equipe cirúrgica trabalhando em conjunto ao redor da mesa" loading="lazy"></div>
+        <figcaption><span class="tile-cat">Equipe</span><span class="tile-name">O trabalho que ninguém vê</span></figcaption>
+      </figure>
+    </div>
+
+    <p class="pf-note">
+      * Ensaio conceitual desta experiência: imagens ilustrativas geradas por inteligência
+      artificial — não retratam pacientes, equipes ou procedimentos reais. Nenhum paciente
+      identificável é exibido neste site.
+    </p>
+  </div>
+</section>
+
+<!-- ══════════ registros (horizontal) ══════════ -->
+<section class="registros" id="registros">
+  <div class="h-stick">
+    <div class="h-track">
+
+      <div class="h-panel h-panel-text">
+        <p class="sec-label">Registros cirúrgicos</p>
+        <h2 class="h-title">Cada procedimento carrega <br>um filme inteiro.</h2>
+        <p class="h-sub">Eu filmo os planos que você vai querer rever — para ensino, para congresso e para mostrar o seu trabalho como ele realmente é.</p>
+        <p class="h-hint">continue rolando →</p>
+      </div>
+
+      <div class="h-panel h-panel-img">
+        <div class="h-media"><img data-media="debrief" src="assets/img/debrief.jpg" alt="Sala cirúrgica montada e iluminada antes do procedimento" loading="lazy"></div>
+        <div class="h-caption">
+          <span class="sec-label">Antes da incisão · sala montada</span>
+          <p>A sala pronta, o silêncio ligado.</p>
+        </div>
+      </div>
+
+      <div class="h-panel h-panel-img">
+        <div class="h-media"><img data-media="bastidores" src="assets/img/bastidores.jpg" alt="Equipe cirúrgica em ação ao redor da mesa durante o procedimento" loading="lazy"></div>
+        <div class="h-caption">
+          <span class="sec-label">Durante · equipe em ação</span>
+          <p>Quatro pares de mãos, um único tempo.</p>
+        </div>
+      </div>
+
+      <div class="h-panel h-panel-cta">
+        <p class="h-cta-line">O próximo registro<br>pode ser <em>o seu</em>.</p>
+        <a class="btn btn-amber btn-big" href="#contato" data-scroll>Falar sobre o meu caso</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ sobre ══════════ -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-media" data-reveal>
+      <div class="sobre-frame">
+        <img data-media="pedro" src="assets/img/pedro.jpg" alt="Paramentação no centro cirúrgico — registro ilustrativo" loading="lazy">
+      </div>
+      <p class="sobre-media-note">Registro ilustrativo gerado por IA — substituir por um retrato real do Pedro em sala.</p>
+    </div>
+
+    <div class="sobre-txt">
+      <p class="sec-label" data-reveal>Sobre</p>
+      <h2 class="sec-title" data-reveal>Oi, eu sou o Pedro.</h2>
+      <p data-reveal>
+        Cinegrafista especializado em <strong>ambiente cirúrgico</strong>. Filmo dentro da sala,
+        paramentado, respeitando a barreira estéril e o fluxo da equipe — sem nunca virar
+        mais um obstáculo entre o cirurgião e o campo.
+      </p>
+      <p data-reveal>
+        Trabalho com <strong>cirurgias, procedimentos ambulatoriais e bastidores de centro
+        cirúrgico</strong> num jeito documental e técnico ao mesmo tempo: plano geral para
+        contexto, macro para a manobra, e a equipe inteira em quadro quando ela merece estar.
+      </p>
+      <p data-reveal>
+        Cada entrega sai em versões pensadas para o uso: a longa para <strong>ensino e
+        congresso</strong>, os cortes verticais para redes, e o material bruto arquivado.
+      </p>
+      <p data-reveal>
+        Meu olhar circula por <strong>São Paulo – SP</strong> e toda a região.
+      </p>
+      <ul class="chips" data-reveal>
+        <li>São Paulo – SP</li>
+        <li>+ região</li>
+        <li>Hospitais e clínicas</li>
+      </ul>
+      <p class="sobre-award" data-reveal>
+        <svg class="laurel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12 3l7 3v5c0 4.2-2.9 7.8-7 9-4.1-1.2-7-4.8-7-9V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/>
+        </svg>
+        Paramentação completa e protocolo de sala respeitados
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ experiência ══════════ -->
+<section class="experiencia" id="experiencia">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label">Experiência</p>
+      <h2 class="sec-title">Como é ser filmado por mim</h2>
+    </header>
+
+    <ol class="steps">
+      <li class="step" data-reveal>
+        <span class="step-f">T/1.4</span>
+        <div>
+          <h3>A conversa</h3>
+          <p>Tudo começa no WhatsApp: você conta a data, o procedimento, o hospital e para que o vídeo serve — ensino, congresso, redes ou arquivo. Eu respondo com um orçamento claro, sem surpresas.</p>
+        </div>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step-f">T/2</span>
+        <div>
+          <h3>O plano de filmagem</h3>
+          <p>Decupagem antes de entrar: pontos de câmera, luz da sala, o que pode e o que não pode aparecer. Alinho autorizações, termo de consentimento e o protocolo do hospital com antecedência.</p>
+        </div>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step-f">T/2.8</span>
+        <div>
+          <h3>O dia do procedimento</h3>
+          <p>Paramentado, presença discreta, zero interferência no fluxo. Cubro os três níveis da história: o plano geral da sala, o macro do campo operatório e a equipe em ação.</p>
+        </div>
+      </li>
+      <li class="step" data-reveal>
+        <span class="step-f">T/4</span>
+        <div>
+          <h3>A entrega</h3>
+          <p>Edição, correção de cor e som tratado. Você recebe a versão longa para ensino, os cortes verticais para redes e o bruto arquivado — no prazo combinado.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ══════════ depoimentos ══════════ -->
+<section class="depoimentos" id="depoimentos">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label">Quem já foi filmado</p>
+      <h2 class="sec-title">Palavras de quem opera</h2>
+    </header>
+
+    <div class="depo-stage" data-reveal>
+      <span class="depo-mark" aria-hidden="true">“</span>
+      <div class="depo-slides">
+        <blockquote class="depo is-active">
+          <p>Ele entra na sala e desaparece. A equipe nem sente que está sendo filmada.</p>
+          <footer>— Dr. [Nome], [especialidade]</footer>
+        </blockquote>
+        <blockquote class="depo">
+          <p>O material virou a melhor aula que eu já dei. O macro do campo ficou impecável.</p>
+          <footer>— Dra. [Nome], [especialidade]</footer>
+        </blockquote>
+        <blockquote class="depo">
+          <p>Protocolo respeitado do começo ao fim. Isso, para mim, vem antes da imagem.</p>
+          <footer>— [Nome], enfermagem cirúrgica</footer>
+        </blockquote>
+        <blockquote class="depo">
+          <p>Entregou antes do prazo e em três versões diferentes. Resolveu o congresso inteiro.</p>
+          <footer>— Dr. [Nome], [especialidade]</footer>
+        </blockquote>
+      </div>
+
+      <div class="depo-nav">
+        <button class="depo-btn" id="depoPrev" aria-label="Depoimento anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="depo-dots" role="tablist" aria-label="Depoimentos"></div>
+        <button class="depo-btn" id="depoNext" aria-label="Próximo depoimento">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <p class="depo-src">Depoimentos ilustrativos — substituir pelos textos reais dos clientes.</p>
+  </div>
+</section>
+
+<!-- ══════════ credenciais ══════════ -->
+<section class="credenciais">
+  <div class="wrap">
+    <div class="premios-core" data-reveal style="margin-inline:auto">
+      <svg class="laurel-big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <path d="M12 3l7 3v5c0 4.2-2.9 7.8-7 9-4.1-1.2-7-4.8-7-9V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/>
+      </svg>
+      <h2 class="premios-title">Filmagem <em>com protocolo</em></h2>
+      <p class="premios-sub">
+        <strong>Paramentação completa</strong>, equipamento higienizado e circulação alinhada
+        com a enfermagem. Consentimento do paciente e política do hospital resolvidos
+        <strong>antes</strong> de a câmera ligar.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ contato ══════════ -->
+<section class="contato" id="contato">
+  <div class="contato-iris" aria-hidden="true"></div>
+  <div class="wrap contato-core">
+    <p class="sec-label" data-reveal>O primeiro clique é seu</p>
+    <h2 class="contato-title" data-reveal>Vamos filmar <br>o <em>seu</em> procedimento?</h2>
+    <p class="contato-sub" data-reveal>Conte a data, o hospital e o objetivo do vídeo — eu respondo com um orçamento sob medida.</p>
+    <div class="contato-actions" data-reveal>
+      <a class="btn btn-amber btn-big" href="#" data-wa>
+        <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5 0-1.9-.2-4-1.7s-2.9-3.2-3-3.4c-.1-.2-.6-1.1-.4-1.9.2-.8.7-1.1.9-1.3.2-.2.4-.2.6-.2h.4c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.3.4c-.1.1-.2.3-.1.5.1.2.5.9 1.1 1.5.8.7 1.4.9 1.6 1 .2.1.4.1.5-.1l.6-.7c.2-.2.3-.1.5 0l1.6.8c.2.1.4.2.4.4v.4z"/></svg>
+        Solicitar orçamento no WhatsApp
+      </a>
+      <p class="contato-alt">ou por aqui: <a href="#" data-ig>@pedro.videomaker</a> · <a href="#" data-mail>e-mail</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ══════════ footer ══════════ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Pedro <em>Videomaker</em></p>
+        <p class="footer-line">Cinegrafia cirúrgica &amp; registro de procedimentos.<br>São Paulo – SP · e região.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Rodapé">
+        <a href="#portfolio" data-scroll>Portfólio</a>
+        <a href="#registros" data-scroll>Registros</a>
+        <a href="#sobre" data-scroll>Sobre</a>
+        <a href="#depoimentos" data-scroll>Depoimentos</a>
+        <a href="#contato" data-scroll>Contato</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="#" data-wa>WhatsApp — a definir</a>
+        <a href="#" data-ig>Instagram</a>
+        <a href="#" data-mail>E-mail</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Pedro Videomaker.</span>
+      <span>Experiência conceitual — vídeo e imagens do portfólio ilustrativos, gerados por inteligência artificial. Nenhum paciente real é retratado.</span>
+    </div>
+
+    <div class="footer-author">
+      <span class="footer-author-label">Site desenvolvido por</span>
+      <img class="footer-author-logo" src="assets/img/yantech-labs.png"
+           alt="YanTech Labs" width="100" height="120" loading="lazy">
+    </div>
+  </div>
+</footer>
+
+<a class="fab-wa" href="#" data-wa aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5 0-1.9-.2-4-1.7s-2.9-3.2-3-3.4c-.1-.2-.6-1.1-.4-1.9.2-.8.7-1.1.9-1.3.2-.2.4-.2.6-.2h.4c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.3.4c-.1.1-.2.3-.1.5.1.2.5.9 1.1 1.5.8.7 1.4.9 1.6 1 .2.1.4.1.5-.1l.6-.7c.2-.2.3-.1.5 0l1.6.8c.2.1.4.2.4.4v.4z"/></svg>
+</a>
+
+<script src="js/config.js"></script>
+<script src="js/media.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
